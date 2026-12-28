@@ -55,7 +55,7 @@ Write-Host "Setting PYTHONPATH for the CURRENT PowerShell session..."
 $pathsToAdd = @(
     (Join-Path $PSScriptRoot "env"),
     $PSScriptRoot,
-    (Join-Path $PSScriptRoot "agent" "stardojo"),
+    (Join-Path $PSScriptRoot "agent\stardojo"),
     (Join-Path $PSScriptRoot "agent")
 )
 
